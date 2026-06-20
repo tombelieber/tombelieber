@@ -1,8 +1,8 @@
-# Hi, I'm Tom
+# Tom Tang
 
 **Senior engineer building agent workflow infrastructure.** · Hong Kong
 
-I build tools that make AI-agent work inspectable, replayable, and shippable: live session dashboards, transcript archives, product-signal mining, and tracked installers.
+I build the control plane around AI-agent work: live session dashboards, transcript archives, product-signal mining, and tracked installers.
 
 ## What I'm building
 
@@ -23,7 +23,7 @@ Chat with your documents 100% on-device — Ollama + hybrid search (BM25 + vecto
 
 ## Writing
 
-Deep-dives with real benchmarks and honest failures: AI-agent workflows, Rust build performance, local inference, and developer tools.
+Build logs with real numbers: AI-agent workflows, Rust build performance, local inference, and developer tools.
 → **[tomtang3.ai](https://tomtang3.ai)**
 
 ## Newsletter
