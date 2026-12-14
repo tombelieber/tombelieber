@@ -1,0 +1,40 @@
+{
+  "budgets": {
+    "checkFastSec": 1,
+    "typecheckSec": 3,
+    "unitTestsSec": 8,
+    "e2eTotalSec": 60
+  },
+  "privacy": {
+    "enabled": true
+  },
+  "commands": {
+    "test": "python3 -B -m unittest discover -s tests"
+  },
+  "affectedRoutes": [
+    {
+      "pattern": "**/*.md",
+      "checks": [
+        "lint"
+      ]
+    },
+    {
+      "pattern": "**/*test*",
+      "checks": [
+        "lint",
+        "test"
+      ],
+      "shards": [
+        "unit"
+      ]
+    }
+  ],
+  "shards": {
+    "unit": [
+      "python3 -B -m unittest discover -s tests -k logos"
+    ],
+    "integration": [
+      "python3 -B -m unittest discover -s tests -k links"
+    ]
+  }
+}
